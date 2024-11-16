@@ -1,5 +1,5 @@
 
-Protocol: 
+Protocol:  
 Client: Read the IP address and port number from the server_info.dat file and connect to the server.  
 (Server: send question to client
 Client: Receives questions from the server and displays them on the screen
