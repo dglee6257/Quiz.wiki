@@ -1,3 +1,4 @@
+<img width="269" alt="picture" src="https://github.com/user-attachments/assets/5648cdd6-ea38-44ba-a36d-4efb9c9d5b83">
 
 Protocol:  
 Client: Read the IP address and port number from the server_info.dat file and connect to the server.  
